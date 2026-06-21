@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Saleem ❤️ | Father's Day Tribute</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+
+<div id="loader">
+    <h1>Loading Saleem's Tribute...</h1>
+</div>
+
+<canvas id="stars"></canvas>
+
+<nav class="navbar">
+    <div class="logo">👑 Saleem</div>
+
+    <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#messages">Messages</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#game">Game</a></li>
+        <li><a href="#guestbook">Guestbook</a></li>
+    </ul>
+</nav>
+
+<section id="hero" class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-badge">
+            ❤️ Happy Father's Day ❤️
+        </span>
+
+        <h1>
+            To The World's Best Dad,
+            <span>Saleem</span>
+        </h1>
+
+        <p>
+            A special tribute from
+            <strong>Saif</strong>,
+            <strong>Sameer</strong>,
+            and
+            <strong>Yasmin</strong>
+            to celebrate the man who has always
+            led with love, strength, wisdom and sacrifice.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button id="fireworksBtn" class="primary-btn">
+                🎆 Celebrate Dad
+            </button>
+
+            <button id="confettiBtn" class="secondary-btn">
+                🎉 Launch Confetti
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="countdown-section">
+
+    <h2>Father's Day Countdown</h2>
+
+    <div id="countdown" class="countdown-grid">
+
+        <div>
+            <h3 id="days">0</h3>
+            <span>Days</span>
+        </div>
+
+        <div>
+            <h3 id="hours">0</h3>
+            <span>Hours</span>
+        </div>
+
+        <div>
+            <h3 id="minutes">0</h3>
+            <span>Minutes</span>
+        </div>
+
+        <div>
+            <h3 id="seconds">0</h3>
+            <span>Seconds</span>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="clock-section">
+
+    <h2>Family Time</h2>
+
+    <div id="liveClock" class="clock">
+        00:00:00
+    </div>
+
+</section>
+
+<section id="story" class="story-section">
+
+    <h2>Our Family Story</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>👨‍👩‍👦 Family First</h3>
+            <p>
+                Saleem built a family centered on love,
+                support and opportunity.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>📚 Guidance</h3>
+            <p>
+                Every lesson and every challenge became
+                a chance to learn and grow.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>🚀 Dreams</h3>
+            <p>
+                Encouraging Saif and Sameer to aim high
+                and chase ambitious goals.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>❤️ Family Legacy</h3>
+            <p>
+                Building memories that will last forever.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="messages" class="messages-section">
+
+    <h2>Messages To Dad</h2>
+
+    <div class="message-cards">
+
+        <div class="message-card">
+            <h3>💙 From Saif</h3>
+
+            <p>
+                Dad, thank you for every sacrifice,
+                every lesson and every opportunity.
+                Your hard work inspires me every day.
+                I hope to make you proud and carry
+                forward the values you've taught me.
+            </p>
+        </div>
+
+        <div class="message-card">
+            <h3>💚 From Sameer</h3>
+
+            <p>
+                Thank you for always supporting us
+                and believing in us.
+                Your strength, patience and kindness
+                mean more than words can express.
+            </p>
+        </div>
+
+        <div class="message-card">
+            <h3>🌹 From Yasmin</h3>
+
+            <p>
+                Thank you for being the foundation
+                of our family and for all the love
+                you bring into our lives.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="quote-section">
+
+    <h2>Dad Wisdom</h2>
+
+    <div id="quoteBox" class="quote-box">
+        Loading quote...
+    </div>
+
+</section>
+
+<section id="gallery" class="gallery-section">
+
+    <h2>Family Memories</h2>
+
+    <p>
+        Upload family photos to create your scrapbook.
+    </p>
+
+    <input type="file" id="photoUpload" multiple>
+
+    <div id="galleryGrid" class="gallery-grid"></div>
+
+</section>
+
+<section id="awards" class="awards-section">
+
+    <h2>Saleem's Achievement Wall</h2>
+
+    <div class="award-grid">
+
+        <div class="award-card">
+            🏆 Best Dad
+        </div>
+
+        <div class="award-card">
+            ❤️ Family Hero
+        </div>
+
+        <div class="award-card">
+            📚 Great Mentor
+        </div>
+
+        <div class="award-card">
+            🌟 Life Inspiration
+        </div>
+
+        <div class="award-card">
+            💪 Strongest Supporter
+        </div>
+
+        <div class="award-card">
+            👑 Family Champion
+        </div>
+
+    </div>
+
+</section>
+
+<section class="globe-section">
+
+    <h2>Our World</h2>
+
+    <p>
+        No matter where life takes us,
+        family keeps us connected.
+    </p>
+
+    <div id="globeContainer"></div>
+
+</section>
+
+<section id="game" class="game-section">
+
+    <h2>Catch The Hearts ❤️</h2>
+
+    <p>
+        Click the hearts and increase your score.
+    </p>
+
+    <h3>
+        Score:
+        <span id="score">0</span>
+    </h3>
+
+    <div id="gameArea"></div>
+
+</section>
+
+<section class="music-section">
+
+    <h2>Background Music</h2>
+
+    <audio id="bgMusic" loop>
+        <source src="assets/music/family.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" class="primary-btn">
+        🎵 Play Music
+    </button>
+
+</section>
+
+<section class="letter-section">
+
+    <h2>Open Letter To Dad</h2>
+
+    <div class="letter">
+
+        <p>
+            Dear Saleem,
+        </p>
+
+        <p>
+            Thank you for your sacrifices,
+            your patience, your wisdom and your love.
+            Everything we have achieved has been made
+            possible because of your support.
+        </p>
+
+        <p>
+            From Saif, Sameer and Yasmin,
+            Happy Father's Day.
+        </p>
+
+        <p>
+            We love you.
+        </p>
+
+        <h3>❤️ Forever Family ❤️</h3>
+
+    </div>
+
+</section>
+
+<section id="guestbook" class="guestbook-section">
+
+    <h2>Guestbook</h2>
+
+    <input
+        type="text"
+        id="guestInput"
+        placeholder="Leave a message for Dad..."
+    >
+
+    <button id="addMessageBtn">
+        Add Message
+    </button>
+
+    <div id="guestMessages"></div>
+
+</section>
+
+<section class="easter-section">
+
+    <h2>Secret Corner</h2>
+
+    <button id="easterEggBtn">
+        🔍 Discover Secret
+    </button>
+
+</section>
+
+<footer>
+
+    <h2>
+        Made With ❤️ By Saif,
+        Sameer & Yasmin
+    </h2>
+
+    <p>
+        Dedicated to Saleem
+    </p>
+
+</footer>
+
+<div id="confettiContainer"></div>
+<div id="fireworksContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
